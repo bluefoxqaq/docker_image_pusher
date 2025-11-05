@@ -1,4 +1,4 @@
-mysql:8.0.40-oraclelinux9
+punksecurity/dnsreaper:2.0.3
 
 
 
