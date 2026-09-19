@@ -1,5 +1,8 @@
-debian:12.14-slim
-debian:12.14
+yavuzlar/vulnlab:latest
+
+
+#debian:12.14-slim
+#debian:12.14
 
 #punksecurity/dnsreaper:2.0.3
 
