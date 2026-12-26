@@ -1,4 +1,9 @@
-yavuzlar/vulnlab:latest
+postgres:16.16-alpine
+
+
+
+
+#yavuzlar/vulnlab:latest
 
 
 #debian:12.14-slim
